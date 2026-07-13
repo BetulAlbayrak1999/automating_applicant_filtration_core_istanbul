@@ -1,0 +1,20 @@
+name = "aaf-api"
+main = "src/index.ts"
+compatibility_date = "2024-11-06"
+compatibility_flags = ["nodejs_compat"]
+
+# Create with: wrangler d1 create aaf  -> paste the returned database_id below.
+[[d1_databases]]
+binding = "DB"
+database_name = "aaf"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+AI_PROVIDER = "claude"
+DASHBOARD_ORIGIN = "http://localhost:3000"
+
+# Secrets (set via `wrangler secret put <NAME>`), do NOT commit real values:
+#   ANTHROPIC_API_KEY, OPENAI_API_KEY,
+#   GOOGLE_SA_EMAIL, GOOGLE_SA_PRIVATE_KEY,
+#   RESEND_API_KEY, CALCOM_WEBHOOK_SECRET,
+#   SESSION_PEPPER, CONTACT_HASH_SALT

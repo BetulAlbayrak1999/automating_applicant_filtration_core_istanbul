@@ -1,0 +1,11 @@
+# Copy to `.dev.vars` and fill in. Never commit the real file.
+AI_PROVIDER=claude
+ANTHROPIC_API_KEY=
+OPENAI_API_KEY=
+GOOGLE_SA_EMAIL=
+GOOGLE_SA_PRIVATE_KEY=
+RESEND_API_KEY=
+CALCOM_WEBHOOK_SECRET=
+SESSION_PEPPER=change-me-random-string
+CONTACT_HASH_SALT=change-me-random-string
+DASHBOARD_ORIGIN=http://localhost:3000

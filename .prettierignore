@@ -1,0 +1,6 @@
+node_modules
+dist
+.next
+out
+.wrangler
+pnpm-lock.yaml
